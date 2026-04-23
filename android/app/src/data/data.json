@@ -1,0 +1,132 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "imageKey": "man1",
+      "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567612/cvafl35dv9wzisdsgtd6.png",
+      "title": "Classic Denim Jacket",
+      "price": 1200,
+      "category": "Mens"
+    },
+    {
+      "id": 2,
+      "imageKey": "man2",
+      "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567613/cwlk21f74nd9iamrlzkh.png",
+      "title": "Urban Fit Hoodie",
+      "price": 2000,
+      "category": "Trending Now"
+    },
+    {
+      "id": 3,
+      "imageKey": "man3",
+      "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567612/qichw3wrcioebkvzudib.png",
+      "title": "Black Slim Jeans",
+      "price": 1800,
+      "category": "Mens"
+    },
+    {
+      "id": 4,
+      "imageKey": "man4",
+      "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567612/vy2q98s8ucsywwxjx2cf.png",
+      "title": "Cable Knit Sweater",
+      "price": 2300,
+      "category": "New"
+    },
+    {
+      "id": 5,
+      "imageKey": "man5",
+      "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567612/smf81ubnfjennk9qbjm4.png",
+      "title": "Classic Peacoat",
+      "price": 3000,
+      "category": "Mens"
+    },
+    {
+      "id": 6,
+      "imageKey": "man6",
+      "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567612/cvafl35dv9wzisdsgtd6.png",
+      "title": "Flannel Check Shirt",
+      "price": 1800,
+      "category": "Womens"
+    },
+    {
+      "id": 7,
+      "imageKey": "man7",
+      "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567612/qichw3wrcioebkvzudib.png",
+      "title": "Ripped Street Jeans",
+      "price": 1500,
+      "category": "Womens"
+    },
+    {
+      "id": 8,
+      "imageKey": "man8",
+      "image": "https://res.cloudinary.com/dlc5c1ycl/image/upload/v1710567613/cwlk21f74nd9iamrlzkh.png",
+      "title": "Lightweight Windbreaker",
+      "price": 2200,
+      "category": "Trending Now"
+    },
+    {
+      "id": 9,
+      "imageKey": "man1",
+      "image": "https://images.pexels.com/photos/1926769/pexels-photo-1926769.jpeg",
+      "title": "Rose Casual Dress",
+      "price": 1899,
+      "category": "Womens"
+    },
+    {
+      "id": 10,
+      "imageKey": "man2",
+      "image": "https://images.pexels.com/photos/1468379/pexels-photo-1468379.jpeg",
+      "title": "Summer Floral Gown",
+      "price": 2599,
+      "category": "Womens"
+    },
+    {
+      "id": 11,
+      "imageKey": "man3",
+      "image": "https://images.pexels.com/photos/1036623/pexels-photo-1036623.jpeg",
+      "title": "Classic Beige Trench",
+      "price": 3299,
+      "category": "New"
+    },
+    {
+      "id": 12,
+      "imageKey": "man4",
+      "image": "https://images.pexels.com/photos/6311475/pexels-photo-6311475.jpeg",
+      "title": "Denim Streetwear Set",
+      "price": 2799,
+      "category": "Trending Now"
+    },
+    {
+      "id": 13,
+      "imageKey": "man5",
+      "image": "https://images.pexels.com/photos/1252983/pexels-photo-1252983.jpeg",
+      "title": "Printed Wrap Top",
+      "price": 1499,
+      "category": "Womens"
+    },
+    {
+      "id": 14,
+      "imageKey": "man6",
+      "image": "https://images.pexels.com/photos/932401/pexels-photo-932401.jpeg",
+      "title": "Elegant Party Outfit",
+      "price": 3499,
+      "category": "New"
+    },
+    {
+      "id": 15,
+      "imageKey": "man7",
+      "image": "https://images.pexels.com/photos/291762/pexels-photo-291762.jpeg",
+      "title": "Light Blue Midi Dress",
+      "price": 2199,
+      "category": "Womens"
+    },
+    {
+      "id": 16,
+      "imageKey": "man8",
+      "image": "https://images.pexels.com/photos/1536619/pexels-photo-1536619.jpeg",
+      "title": "Office Ready Blazer",
+      "price": 2999,
+      "category": "Trending Now"
+    }
+  ]
+}
